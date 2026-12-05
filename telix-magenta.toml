@@ -1,0 +1,119 @@
+# DOS Phosphor — a CRT-softened take on the classic 16-color DOS palette
+
+# --- Background & base text ---
+"ui.background" = { bg = "black" }             # indigo-blue, less harsh than pure DOS blue
+"ui.text" = { fg = "light-gray" }                  # warm phosphor white
+
+# --- Cursor ---
+"ui.cursor" = { fg = "blue", bg = "white" }
+"ui.cursor.primary" = { fg = "blue", bg = "light-yellow" }  # warm amber highlight
+"ui.cursorline.primary" = { bg="#202020"}
+
+# --- Selection ---
+"ui.selection" = { bg = "blue" }         # soft blended blue
+
+# --- Menu bar ---
+"ui.statusline" = { fg = "yellow", bg = "red" }
+"ui.statusline.inactive" = { fg = "inactive-blue", bg = "gray" }
+
+# --- Menus / popups ---
+"ui.popup" = { fg = "light-cyan", bg = "blue" }   # slightly warm gray
+"ui.menu" = { fg = "light-gray", bg = "blue" }
+"ui.menu.selected" = { fg = "light-yellow", bg = "red" }
+"ui.help" = { fg = "light-cyan", bg="blue" }
+
+# --- Window borders ---
+"ui.window" = { fg = "border" }
+
+# --- Line numbers ---
+"ui.linenr" = { fg = "#333333", bg="black" }
+"ui.linenr.selected" = { fg = "light-gray", bg="black" }
+"ui.gutter" = { bg = "black" }
+# "ui.virtual.ruler" = { bg = "#222222" }
+# "ui.virtual.whitespace" = { fg = "#000000" }
+
+# --- Syntax ---
+# "keyword" = { fg = "light-blue" }
+"keyword" = { fg = "light-gray" }
+"type" = { fg = "light-blue" }                      # softened cyan
+# "variable" = { fg = "light-gray" }
+"variable" = { fg = "magenta" }
+# "variable" = { fg = "magenta" }
+"function" = { fg = "light-cyan" }                # phosphor yellow
+"function.builtin" = { fg = "light-gray" }
+"string" = { fg = "cyan" }                   # muted green glow
+# "number" = { fg = "light-gray" }
+"constant" = { fg = "light-gray" }                   # softened red
+"comment" = { fg = "light-black" }              # dim green, low contrast
+"operator" = { fg = "yellow" }
+"punctuation" = { fg = "light-black" }
+
+# --- Diagnostics ---
+"error" = { fg = "red" }
+"warning" = { fg = "yellow" }
+"info" = { fg = "cyan" }
+"hint" = { fg = "hint" }
+# "diagnostic.info" = { fg="cyan" }
+
+# --- Diff ---
+"diff.plus" = { fg = "green" }
+"diff.minus" = { fg = "red" }
+"diff.delta" = { fg = "yellow" }
+
+# --- Markdown --
+"markup.heading.1" = { fg = "yellow", bg="blue" }#, modifiers = ["bold"] }
+"markup.heading.2" = { fg = "white", bg="blue" }#modifiers = ["bold"] }
+"markup.heading.3" = { fg = "light-gray", bg="blue" }#modifiers = ["bold"] }
+"markup.heading" = { fg = "cyan", bg="blue" }   # h4–h6 fallback
+"markup.heading.marker" = { fg = "light-black", bg="blue" }
+
+"markup.bold" = { fg="yellow" }
+"markup.italic" = { fg="green" }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.list" = { fg = "magenta" }
+"markup.quote" = { fg = "red"  }
+"markup.link.url" = { fg = "#56b6c2", underline = { style = "line" } }
+"markup.link.text" = { fg = "#61afef" }
+"markup.link.label" = { fg = "#61afef" }
+"markup.raw" = { fg = "magenta", bg="black" }   # inline code and code blocks
+
+
+
+# The palette must stay at the end of the file: in TOML, every key after a
+# [table] header belongs to that table.
+[palette]
+# --- DOS 16, normal intensity ---
+black         = "#1A1A1A"
+blue          = "#1421B1"
+green         = "#2FA112"
+cyan          = "#609494"
+red           = "#CA3310"
+# magenta       = "#B878B8"
+magenta       = "#915E91"
+brown         = "#C08A58"
+# mid-gray      = "#96917D"
+mid-gray      = "#909595"
+light-gray    = "#B8B39A"
+
+# --- DOS 16, high intensity ---
+gray          = "#7A7A7A"
+light-black   = "#5A5A5A"
+light-blue    = "#4275D9"
+light-green   = "#90D890"
+# light-cyan    = "#90D8D8"
+light-cyan    = "#9CEAEA"
+light-red     = "#E09090"
+# light-magenta = "#D890D8"
+light-magenta = "#EA9CEA"
+# yellow        = "#C7D246"
+yellow        = "#FFFF00"
+white         = "#E8E4C8"
+
+# --- In-between shades ---
+selection     = "#2020A0"   # selection background
+dim-green     = "#6FA06F"   # comments
+bar           = "#DCD6B8"   # statusline background
+border        = "#C8C2A8"   # window borders
+hint          = "#9A9680"   # hint diagnostics
+inactive-blue = "#303060"   # inactive statusline text
+cursorline    = "#0B0B97"
